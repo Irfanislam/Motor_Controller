@@ -1,6 +1,2 @@
 What's New
-Check motor status by sending one misscall
-Alert for motor Bypass ON
-Enable call confirmation and set Ring count
 Auto SYSTEM unit distribution to Owners
-Get kWh log via SMS
